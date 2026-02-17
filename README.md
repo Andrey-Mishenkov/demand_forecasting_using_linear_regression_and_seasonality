@@ -1,0 +1,2 @@
+# demand_forecasting_using_linear_regression_seasonality
+Sales Analysis and Demand Forecasting using Linear Regression and Seasonality Coefficients
